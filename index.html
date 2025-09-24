@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="te">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vivek Chamanthula — Portfolio</title>
+  <meta name="description"
+    content="Vivek — Full Stack Python Developer. Portfolio with projects, skills, timeline, and contact.">
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- tsparticles for background -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.0/tsparticles.bundle.min.js"></script>
+
+  <!-- EmailJS SDK (demo integration) -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3.2.0/dist/email.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Particles background canvas -->
+  <div id="tsparticles"></div>
+
+  <!-- Floating settings: theme & rotate name -->
+  <div class="floating-settings" aria-hidden="false">
+    <button id="toggleTheme" title="Toggle dark/light"><i class="fa-regular fa-moon"></i></button>
+    <button id="rotateTitles" title="Pause/Play titles"><i class="fa-solid fa-rotate"></i></button>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.png" alt="logo" class="logo" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <div class="brand-name">Vivek<span class="dot">.</span></div>
+          <div class="brand-sub">Full Stack Python • Web Developer</div>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h1 class="hello">Hi, I'm <span class="name">Vivek</span></h1>
+
+        <h2 class="rotating">
+          <span id="typedTitle" class="typed"></span>
+          <span class="cursor">|</span>
+        </h2>
+
+        <p class="lead">I build fast, secure & user-friendly web applications using Python (Django), modern JavaScript
+          and good design.</p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">See Projects</a>
+          <a class="btn ghost" href="assets/Vivek_Chamanthula_FullStack_Developer_Resume.pdf" download>Download
+            Resume</a>
+        </div>
+
+        <ul class="quick-stats">
+          <li><strong>4+</strong><span>Projects</span></li>
+          <li><strong>Python</strong><span>•Django</span></li>
+          <li><strong>Responsive</strong><span>Mobile & Desktop</span></li>
+        </ul>
+
+        <div class="socials">
+          <a href="https://github.com/vivek-chamanthula" aria-label="github"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/vivek-chamanthula-386828360/" aria-label="linkedin"><i
+              class="fab fa-linkedin"></i></a>
+          <a href="https://x.com/home" aria-label="twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <aside class="hero-right">
+        <div class="profile-card">
+          <div class="profile-photo-wrap">
+            <img src="assets/user.jpg" alt="Vivek profile" class="profile-photo">
+            <div class="photo-glow"></div>
+          </div>
+          <h3>Vivek Chamanthula</h3>
+          <p class="muted">B.Sc. Computers • Aspiring Full Stack Web Developer</p>
+
+          <div class="badges">
+            <span>Python,</span><span>Django,</span><span>JavaScript,</span><span>HTML/CSS,</span><span>SQL</span>
+          </div>
+
+          <a href="#contact" class="btn small">Contact</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I am a recent B.Sc. Computers graduate from Chodavaram, aspiring to become a Full-Stack Python Developer. I
+            am passionate about building projects that address real-world problems and deliver practical solutions. One
+            of my notable projects is PHOENIX CIRCUIT, a gaming platform designed as a large-scale gaming hub featuring
+            a wide variety of games and rich gaming content.</p>
+          <ul class="about-list">
+            <li><strong>Location:</strong> Visakhapathnam,India</li>
+            <li><strong>Email:</strong> <a href="mailto:you@example.com"
+                style="color:rgb(80, 204, 238);">vivekchamanthula@gmail.com</a></li>
+            <li><strong>Looking for:</strong>Frontend Developer/Backend Developer /Full Stack Developer roles</li>
+          </ul>
+        </div>
+
+        <div class="about-cards">
+          <div class="card highlight">
+            <h4>Featured</h4>
+            <p>Gaming Platform — Prototype: JavaScript, Gaming Content</p>
+            <a href="#projects" class="btn small ghost">View</a>
+          </div>
+          <div class="card">
+            <h4>Availability</h4>
+            <p>Available for remote internships & junior roles. Ready to contribute from day one.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-percent="90">
+          <h4>Frontend</h4>
+          <div class="radial"><svg viewBox="0 0 36 36">
+              <path class="bar" d="M18 2.0845a15.9155 15.9155 0 1 1 0 31.831" />
+            </svg><span class="pct">0%</span></div>
+          <p>HTML, CSS, JavaScript, jQuery, Responsive Design</p>
+        </div>
+
+        <div class="skill-card" data-percent="88">
+          <h4>Backend</h4>
+          <div class="radial"><svg viewBox="0 0 36 36">
+              <path class="bar" d="M18 2.0845a15.9155 15.9155 0 1 1 0 31.831" />
+            </svg><span class="pct">0%</span></div>
+          <p>Python, Django, REST APIs</p>
+        </div>
+
+        <div class="skill-card" data-percent="75">
+          <h4>Database</h4>
+          <div class="radial"><svg viewBox="0 0 36 36">
+              <path class="bar" d="M18 2.0845a15.9155 15.9155 0 1 1 0 31.831" />
+            </svg><span class="pct">0%</span></div>
+          <p>MySQL</p>
+        </div>
+
+        <div class="skill-card" data-percent="65">
+          <h4>Security & Testing</h4>
+          <div class="radial"><svg viewBox="0 0 36 36">
+              <path class="bar" d="M18 2.0845a15.9155 15.9155 0 1 1 0 31.831" />
+            </svg><span class="pct">0%</span></div>
+          <p>Authentication Flows, Debugging</p>
+        </div>
+
+        <div class="skill-card" data-percent="80">
+          <h4>Plateforms</h4>
+          <div class="radial"><svg viewBox="0 0 36 36">
+              <path class="bar" d="M18 2.0845a15.9155 15.9155 0 1 1 0 31.831" />
+            </svg><span class="pct">0%</span></div>
+          <p>Git,GitHub,Netlify</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Selected Projects</h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/game_logo.png" alt="PHOENIX CIRCUIT">
+          </div>
+          <div class="project-body">
+            <h3>Gaming Platform</h3>
+            <p> a gaming platform designed as a large-scale gaming hub featuring
+              a wide variety of games and rich gaming content.</p>
+            <div class="tags"><span>Html</span><span>Css</span><span>JavaScript</span><span>jQuery</span></div>
+            <div class="project-actions">
+              <a class="btn small" href="#" target="_blank">Live Demo</a>
+              <a class="btn small ghost" href="#" target="_blank">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/tt.png" alt="Portfolio">
+          </div>
+          <div class="project-body">
+            <h3>Portfolio Template</h3>
+            <p>Stylish, fast, accessible portfolio template built with HTML/CSS/JS.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>jQuery</span></div>
+            <div class="project-actions">
+              <a class="btn small" href="#" target="_blank">Preview</a>
+              <a class="btn small ghost" href="#" target="_blank">Source</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="assets/ek.png" alt="LINGOLIFT">
+          </div>
+          <div class="project-body">
+            <h3>LINGOLIFT </h3>
+            <p>English language learners with categorized video
+              content.</p>
+            <div class="tags"><span>Html</span><span>Css</span></div>
+            <div class="project-actions">
+              <a class="btn small" href="#" target="_blank">Preview</a>
+              <a class="btn small ghost" href="#" target="_blank">Source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section alt">
+    <div class="container">
+      <h2>Education & Timeline</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="time">2025 </div>
+          <div class="info">
+            <h4>Full Stack Python Training — Tekes Academy</h4>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="time">2022 -2025</div>
+          <div class="info">
+            <h4>B.Sc. Computers — Vidyarthi Degree College, Chodavaram</h4>
+
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="time">2020-2022</div>
+          <div class="info">
+            <h4>M.P.C — S.S.P Junior College,Chodavaram</h4>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="time">2020</div>
+          <div class="info">
+            <h4>S.S.C —Z.P.HIGH School ,Vechalam</h4>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+    <div class="container resume-wrap">
+      <h2>Resume (Preview)</h2>
+      <div class="resume-frame">
+        <!-- Embed dummy resume.pdf from assets -->
+        <iframe src="assets/Vivek_Chamanthula_FullStack_Developer_Resume.pdf" title="Resume" frameborder="0"></iframe>
+      </div>
+      <a href="assets/resume.pdf" download class="btn primary">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt">
+    <div class="container contact-grid">
+      <div class="contact-info card">
+        <h3>Get in touch</h3>
+        <p>Ready to collaborate — send a message and I'll reply soon.</p>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-location-dot"></i> Visakhapathnam,India</li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:you@example.com"
+              style="color:rgba(255, 255, 255, 0.616)">vivekchamanthula@gmail.com</a></li>
+          <li><i class="fa-solid fa-phone"></i> +919381853153</li>
+        </ul>
+
+        <div class="socials">
+          <a href="https://github.com/vivek-chamanthula"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/vivek-chamanthula-386828360/"><i class="fab fa-linkedin"></i></a>
+          <a href="https://x.com/home"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form card" novalidate>
+        <h3>Message me</h3>
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="email" id="email" placeholder="Your email" required>
+        <input type="text" id="subject" placeholder="Subject">
+        <textarea id="message" rows="6" placeholder="Your message" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send</button>
+          <button type="reset" class="btn ghost">Reset</button>
+        </div>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Vivek Chamanthula — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
